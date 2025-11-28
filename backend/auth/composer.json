@@ -1,0 +1,15 @@
+{
+    "name": "tobex/auth",
+    "autoload": {
+        "psr-4": {
+            "Tobex\\Auth\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Tobiloba-1",
+            "email": "tobilobaowoeye96@gmail.com"
+        }
+    ],
+    "require": {}
+}
